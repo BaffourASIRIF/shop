@@ -1,0 +1,16 @@
+SHOP INVENTORY (HTML) — EASIEST WAY
+====================================
+
+1. Double-click:  OPEN-SHOP.bat
+
+2. Sign in:
+   Email:    admin@shop.com
+   Password: admin123
+
+3. Use the sidebar: Products, Stock & Sales (sell = auto-recorded), Sales list, Invoices, Reports.
+
+When you sell (Stock page, Sales page, or Invoice), a sale is saved automatically.
+
+No Node.js. No MongoDB. Data saves in your browser (localStorage).
+
+Alternative: open shop-inventory\index.html in Chrome or Edge.

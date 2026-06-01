@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+uploads/*
+!uploads/.gitkeep
+backend/backups/
+.env
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+.vscode/
